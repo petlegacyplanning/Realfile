@@ -1,0 +1,255 @@
+{
+  "country": "United States",
+  "states": [
+    {
+      "name": "Alabama",
+      "slug": "alabama",
+      "cities": ["Birmingham","Montgomery","Huntsville","Mobile","Tuscaloosa"]
+    },
+    {
+      "name": "Alaska",
+      "slug": "alaska",
+      "cities": ["Anchorage","Fairbanks","Juneau","Sitka","Ketchikan"]
+    },
+    {
+      "name": "Arizona",
+      "slug": "arizona",
+      "cities": ["Phoenix","Tucson","Mesa","Scottsdale","Tempe"]
+    },
+    {
+      "name": "Arkansas",
+      "slug": "arkansas",
+      "cities": ["Little Rock","Fort Smith","Fayetteville","Springdale","Jonesboro"]
+    },
+    {
+      "name": "California",
+      "slug": "california",
+      "cities": ["Los Angeles","San Diego","San Jose","San Francisco","Sacramento"]
+    },
+    {
+      "name": "Colorado",
+      "slug": "colorado",
+      "cities": ["Denver","Colorado Springs","Aurora","Fort Collins","Boulder"]
+    },
+    {
+      "name": "Connecticut",
+      "slug": "connecticut",
+      "cities": ["Bridgeport","New Haven","Stamford","Hartford","Waterbury"]
+    },
+    {
+      "name": "Delaware",
+      "slug": "delaware",
+      "cities": ["Wilmington","Dover","Newark","Middletown","Smyrna"]
+    },
+    {
+      "name": "Florida",
+      "slug": "florida",
+      "cities": ["Miami","Orlando","Tampa","Jacksonville","Fort Lauderdale"]
+    },
+    {
+      "name": "Georgia",
+      "slug": "georgia",
+      "cities": ["Atlanta","Savannah","Augusta","Columbus","Athens"]
+    },
+    {
+      "name": "Hawaii",
+      "slug": "hawaii",
+      "cities": ["Honolulu","Hilo","Kailua","Kapolei","Waipahu"]
+    },
+    {
+      "name": "Idaho",
+      "slug": "idaho",
+      "cities": ["Boise","Meridian","Nampa","Idaho Falls","Pocatello"]
+    },
+    {
+      "name": "Illinois",
+      "slug": "illinois",
+      "cities": ["Chicago","Aurora","Naperville","Joliet","Rockford"]
+    },
+    {
+      "name": "Indiana",
+      "slug": "indiana",
+      "cities": ["Indianapolis","Fort Wayne","Evansville","South Bend","Bloomington"]
+    },
+    {
+      "name": "Iowa",
+      "slug": "iowa",
+      "cities": ["Des Moines","Cedar Rapids","Davenport","Sioux City","Iowa City"]
+    },
+    {
+      "name": "Kansas",
+      "slug": "kansas",
+      "cities": ["Wichita","Overland Park","Kansas City","Olathe","Topeka"]
+    },
+    {
+      "name": "Kentucky",
+      "slug": "kentucky",
+      "cities": ["Louisville","Lexington","Bowling Green","Owensboro","Covington"]
+    },
+    {
+      "name": "Louisiana",
+      "slug": "louisiana",
+      "cities": ["New Orleans","Baton Rouge","Shreveport","Lafayette","Lake Charles"]
+    },
+    {
+      "name": "Maine",
+      "slug": "maine",
+      "cities": ["Portland","Lewiston","Bangor","South Portland","Auburn"]
+    },
+    {
+      "name": "Maryland",
+      "slug": "maryland",
+      "cities": ["Baltimore","Frederick","Rockville","Gaithersburg","Annapolis"]
+    },
+    {
+      "name": "Massachusetts",
+      "slug": "massachusetts",
+      "cities": ["Boston","Worcester","Springfield","Cambridge","Lowell"]
+    },
+    {
+      "name": "Michigan",
+      "slug": "michigan",
+      "cities": ["Detroit","Grand Rapids","Warren","Sterling Heights","Lansing"]
+    },
+    {
+      "name": "Minnesota",
+      "slug": "minnesota",
+      "cities": ["Minneapolis","Saint Paul","Rochester","Bloomington","Duluth"]
+    },
+    {
+      "name": "Mississippi",
+      "slug": "mississippi",
+      "cities": ["Jackson","Gulfport","Southaven","Hattiesburg","Biloxi"]
+    },
+    {
+      "name": "Missouri",
+      "slug": "missouri",
+      "cities": ["Kansas City","Saint Louis","Springfield","Columbia","Independence"]
+    },
+    {
+      "name": "Montana",
+      "slug": "montana",
+      "cities": ["Billings","Missoula","Great Falls","Bozeman","Butte"]
+    },
+    {
+      "name": "Nebraska",
+      "slug": "nebraska",
+      "cities": ["Omaha","Lincoln","Bellevue","Grand Island","Kearney"]
+    },
+    {
+      "name": "Nevada",
+      "slug": "nevada",
+      "cities": ["Las Vegas","Henderson","Reno","North Las Vegas","Sparks"]
+    },
+    {
+      "name": "New Hampshire",
+      "slug": "new-hampshire",
+      "cities": ["Manchester","Nashua","Concord","Dover","Rochester"]
+    },
+    {
+      "name": "New Jersey",
+      "slug": "new-jersey",
+      "cities": ["Newark","Jersey City","Paterson","Elizabeth","Edison"]
+    },
+    {
+      "name": "New Mexico",
+      "slug": "new-mexico",
+      "cities": ["Albuquerque","Las Cruces","Rio Rancho","Santa Fe","Roswell"]
+    },
+    {
+      "name": "New York",
+      "slug": "new-york",
+      "cities": ["New York City","Buffalo","Rochester","Yonkers","Syracuse"]
+    },
+    {
+      "name": "North Carolina",
+      "slug": "north-carolina",
+      "cities": ["Charlotte","Raleigh","Greensboro","Durham","Winston-Salem"]
+    },
+    {
+      "name": "North Dakota",
+      "slug": "north-dakota",
+      "cities": ["Fargo","Bismarck","Grand Forks","Minot","West Fargo"]
+    },
+    {
+      "name": "Ohio",
+      "slug": "ohio",
+      "cities": ["Columbus","Cleveland","Cincinnati","Toledo","Akron"]
+    },
+    {
+      "name": "Oklahoma",
+      "slug": "oklahoma",
+      "cities": ["Oklahoma City","Tulsa","Norman","Broken Arrow","Lawton"]
+    },
+    {
+      "name": "Oregon",
+      "slug": "oregon",
+      "cities": ["Portland","Eugene","Salem","Gresham","Hillsboro"]
+    },
+    {
+      "name": "Pennsylvania",
+      "slug": "pennsylvania",
+      "cities": ["Philadelphia","Pittsburgh","Allentown","Erie","Reading"]
+    },
+    {
+      "name": "Rhode Island",
+      "slug": "rhode-island",
+      "cities": ["Providence","Warwick","Cranston","Pawtucket","East Providence"]
+    },
+    {
+      "name": "South Carolina",
+      "slug": "south-carolina",
+      "cities": ["Charleston","Columbia","Greenville","Spartanburg","Myrtle Beach"]
+    },
+    {
+      "name": "South Dakota",
+      "slug": "south-dakota",
+      "cities": ["Sioux Falls","Rapid City","Aberdeen","Brookings","Watertown"]
+    },
+    {
+      "name": "Tennessee",
+      "slug": "tennessee",
+      "cities": ["Nashville","Memphis","Knoxville","Chattanooga","Clarksville"]
+    },
+    {
+      "name": "Texas",
+      "slug": "texas",
+      "cities": ["Houston","Dallas","Austin","San Antonio","Fort Worth"]
+    },
+    {
+      "name": "Utah",
+      "slug": "utah",
+      "cities": ["Salt Lake City","Provo","West Valley City","Ogden","St George"]
+    },
+    {
+      "name": "Vermont",
+      "slug": "vermont",
+      "cities": ["Burlington","South Burlington","Rutland","Barre","Montpelier"]
+    },
+    {
+      "name": "Virginia",
+      "slug": "virginia",
+      "cities": ["Virginia Beach","Norfolk","Chesapeake","Richmond","Arlington"]
+    },
+    {
+      "name": "Washington",
+      "slug": "washington",
+      "cities": ["Seattle","Spokane","Tacoma","Vancouver","Bellevue"]
+    },
+    {
+      "name": "West Virginia",
+      "slug": "west-virginia",
+      "cities": ["Charleston","Huntington","Morgantown","Parkersburg","Wheeling"]
+    },
+    {
+      "name": "Wisconsin",
+      "slug": "wisconsin",
+      "cities": ["Milwaukee","Madison","Green Bay","Kenosha","Racine"]
+    },
+    {
+      "name": "Wyoming",
+      "slug": "wyoming",
+      "cities": ["Cheyenne","Casper","Laramie","Gillette","Rock Springs"]
+    }
+  ]
+}
